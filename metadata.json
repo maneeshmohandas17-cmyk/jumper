@@ -1,0 +1,6 @@
+{
+  "name": "Kiri Ridge",
+  "description": "A calm, nocturnal silhouette endless runner across misty Japanese mountain ridges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
